@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Rekomendasi Wisata Cianjur</title>
+    <link rel="stylesheet" href="style.css">
+    <style>
+        .wisata-container {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+            gap: 20px;
+            padding: 40px 20px;
+            max-width: 1200px;
+            margin: 0 auto;
+        }
+        .wisata-card {
+            background: white;
+            border-radius: 15px;
+            overflow: hidden;
+            box-shadow: 0 4px 15px rgba(0,0,0,0.1);
+            transition: transform 0.3s;
+        }
+        .wisata-card:hover {
+            transform: translateY(-10px);
+        }
+        .wisata-card img {
+            width: 100%;
+            height: 200px;
+            object-fit: cover;
+        }
+        .wisata-info {
+            padding: 20px;
+        }
+        .wisata-info h3 {
+            color: #e65100;
+            margin-bottom: 10px;
+        }
+        .wisata-info p {
+            font-size: 0.9rem;
+            color: #555;
+        }
+    </style>
+</head>
+<body>
+
+    <nav class="navbar">
+        <div class="nav-container">
+            <ul class="nav-links">
+                <li><a href="index.html">Beranda</a></li>
+                <li><a href="index3.html">Peta Cianjur</a></li>
+                <li><a href="index2.html">Rekomendasi Wisata</a></li>
+            </ul>
+        </div>
+    </nav>
+
+    <header style="text-align: center; margin-top: 40px;">
+        <h1>Destinasi Wisata Pilihan</h1>
+        <p>Jelajahi keindahan alam dan budaya Kota Cianjur</p>
+    </header>
+
+    <div class="wisata-container">
+
+        <div class="wisata-card">
+            <img src="kebun raya cibodas.png" alt="Kebun Raya Cibodas">
+            <div class="wisata-info">
+                <h3>Kebun Raya Cibodas</h3>
+                <p>Taman botani yang sejuk dengan koleksi tanaman langka dan pemandangan Gunung Gede-Pangrango.</p>
+            </div>
+        </div>
+
+        <div class="wisata-card">
+            <img src="gunung padang.png" alt="Situs Gunung Padang">
+            <div class="wisata-info">
+                <h3>Situs Gunung Padang</h3>
+                <p>Situs megalitikum terbesar di Asia Tenggara yang menyimpan misteri sejarah peradaban kuno.</p>
+            </div>
+        </div>
+
+        <div class="wisata-card">
+            <img src="taman bunga.png" alt="Taman Bunga Nusantara">
+            <div class="wisata-info">
+                <h3>Taman Bunga Nusantara</h3>
+                <p>Taman bunga tematik dengan berbagai gaya dari seluruh dunia, cocok untuk spot foto estetik.</p>
+            </div>
+        </div>
+    </div>
+
+</body>
+</html>
